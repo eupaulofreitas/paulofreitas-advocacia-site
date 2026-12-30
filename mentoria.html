@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MG4X8H27"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Mentoria Muse na Advocacia — Pré-inscrição | Paulo Freitas</title>
+    <meta name="description" content="Mentoria Muse na Advocacia, com Paulo Alessandro de Freitas (OAB/MT 28.249): o passo a passo para usar o Muse no escritório, com assessores por área, regras e conferência humana. Pré-inscrição aberta." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mentoria Muse na Advocacia — Pré-inscrição" />
+    <meta property="og:description" content="O passo a passo completo para usar o Muse no escritório de advocacia, com método e sigilo. Pré-inscrição aberta." />
+    <meta property="og:image" content="https://paulofreitas.adv.br/retrato-c1-final-2026.jpg" />
+    <meta property="og:locale" content="pt_BR" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --blue: #193149;
+        --blue-deep: #101f31;
+        --blue-soft: #24425f;
+        --ivory: #FFF7E9;
+        --paper: #FFFDF7;
+        --taupe: #A67A55;
+        --taupe-dark: #8A6242;
+        --ink: #22303E;
+        --ink-soft: #48586A;
+        --line: #E3D9C6;
+        --card: #FFFFFF;
+        --header-bg: rgba(255, 247, 233, 0.97);
+        --shadow: 0 18px 40px rgba(16, 31, 49, 0.14);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #0D1B2A;
+          --ivory: #FFF7E9;
+          --ink: #F2EAD8;
+          --ink-soft: #C4BBA6;
+          --line: #2A4258;
+          --card: #14273C;
+          --header-bg: rgba(13, 27, 42, 0.97);
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        line-height: 1.6;
+        font-size: 17px;
+      }
+      h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.2; margin: 0; }
+      p { margin: 0; }
+      a { color: inherit; }
+      img { max-width: 100%; display: block; }
+      .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Header ---------- */
+      header.site {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--header-bg);
+        border-bottom: 1px solid var(--line);
+        backdrop-filter: blur(6px);
+      }
+      .header-in { display: flex; align-items: center; gap: 20px; min-height: 128px; }
+      .brand { display: flex; align-items: center; text-decoration: none; flex: none; }
+      .brand img { height: 104px; width: auto; }
+      nav.main { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+      nav.main a {
+        text-decoration: none; font-weight: 600; font-size: 15.5px;
+        padding: 12px 12px; min-height: 44px; display: inline-flex; align-items: center;
+        border-radius: 12px;
+      }
+      nav.main a:hover { background: rgba(166, 122, 85, 0.14); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 48px; padding: 12px 24px; border-radius: 999px;
+        font-weight: 700; font-size: 16px; text-decoration: none; border: 1px solid transparent;
+        cursor: pointer; transition: background 0.15s ease, transform 0.15s ease;
+      }
+      .btn:active { transform: translateY(1px); }
+      .btn-whats { background: #137638; color: #fff; }
+      .btn-whats:hover { background: #0E5B2B; }
+      .btn-blue { background: var(--blue); color: var(--ivory); }
+      .btn-blue:hover { background: var(--blue-soft); }
+      .btn-outline { border-color: rgba(255, 247, 233, 0.55); color: var(--ivory); background: transparent; }
+      .btn-outline:hover { background: rgba(255, 247, 233, 0.12); }
+      .btn-sm { min-height: 44px; padding: 8px 16px; font-size: 15px; }
+      .menu-toggle {
+        display: none; margin-left: auto; background: none; border: 1px solid var(--line);
+        border-radius: 12px; min-width: 48px; min-height: 48px; cursor: pointer;
+        align-items: center; justify-content: center; color: var(--ink);
+      }
+      @media (max-width: 860px) {
+        nav.main {
+          display: none; position: absolute; top: 100%; left: 0; right: 0;
+          flex-direction: column; align-items: stretch; gap: 0;
+          background: var(--header-bg); border-bottom: 1px solid var(--line); padding: 12px 16px 16px;
+        }
+        nav.main.open { display: flex; }
+        nav.main a { padding: 12px 12px; border-bottom: 1px solid var(--line); border-radius: 0; }
+        nav.main .btn { margin-top: 12px; }
+        .menu-toggle { display: inline-flex; }
+        .header-in { min-height: 108px; }
+        .brand img { height: 84px; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero { background: var(--blue); color: var(--ivory); }
+      .hero-in {
+        display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px;
+        padding-top: 64px; padding-bottom: 72px; align-items: center;
+      }
+      .hero .rule { width: 56px; height: 3px; background: var(--taupe); border: none; margin: 0 0 24px; }
+      .hero h1 { font-size: clamp(32px, 4.6vw, 50px); font-weight: 600; }
+      .hero h1 em { font-style: normal; color: #D9B98F; }
+      .hero .lead { margin-top: 20px; font-size: 19px; color: #EDE3CE; max-width: 34em; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+      .hero-ctas .hero-whatsapp { background:#FFF7E9; color:#193149; border-color:#FFF7E9; }
+      .hero-ctas .hero-whatsapp:hover { background:#F1E5D0; border-color:#F1E5D0; color:#193149; }
+      .hero-ctas .hero-whatsapp svg { color:#137638; flex:none; }
+      .hero-ctas .hero-whatsapp:focus-visible { outline:3px solid #D9B98F; outline-offset:4px; }
+      .hero-areas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
+      .hero-areas a {
+        border: 1px solid rgba(255, 247, 233, 0.35); border-radius: 999px;
+        padding: 8px 16px; min-height: 40px; display: inline-flex; align-items: center;
+        text-decoration: none; font-size: 15px; font-weight: 600; color: var(--ivory);
+      }
+      .hero-areas a:hover { border-color: var(--taupe); background: rgba(166, 122, 85, 0.18); }
+      .hero-photo { --hero-photo-width: min(calc(100% - 14px), 310px); }
+      .hero-frame, .hero-photo figcaption { width: var(--hero-photo-width); margin-inline: auto; }
+      .hero-frame { position: relative; }
+      .hero-frame::before {
+        content: ""; position: absolute; inset: 14px -14px -14px 14px;
+        border: 2px solid var(--taupe); border-radius: 12px; pointer-events: none;
+      }
+      .hero-crop { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 12px; }
+      .hero-crop img { position: absolute; display:block; width: 132%; max-width: none; height: auto; left: -12%; top: -3%; }
+      @media (max-width: 600px) { .hero-photo { --hero-photo-width: min(calc(100% - 14px), 248px); } .sobre-photo img { width: min(100%, 248px); } }
+      .hero-photo figcaption {
+        position: relative; margin-top: 28px; font-size: 15px; text-align: left; color: #EDE3CE;
+      }
+      .hero-photo figcaption strong { color: var(--ivory); }
+      @media (max-width: 860px) {
+        .hero-in { grid-template-columns: 1fr; padding-top: 44px; padding-bottom: 52px; gap: 36px; }
+        .hero-photo { max-width: 420px; }
+      }
+
+      /* ---------- Sections ---------- */
+      section.block { padding: 72px 0; }
+      section.block.alt { background: var(--ivory); }
+      @media (prefers-color-scheme: dark) {
+        section.block.alt { background: #10222F; }
+      }
+      .sec-head { max-width: 720px; margin-bottom: 40px; }
+      .sec-head .rule { width: 48px; height: 3px; background: var(--taupe); border: none; margin: 0 0 20px; }
+      .sec-head h2 { font-size: clamp(27px, 3.4vw, 38px); font-weight: 600; }
+      .sec-head p { margin-top: 12px; color: var(--ink-soft); font-size: 18px; }
+
+      /* ---------- Áreas ---------- */
+      .area {
+        display: grid; grid-template-columns: 300px 1fr; gap: 40px;
+        padding: 44px 0; border-top: 1px solid var(--line);
+        scroll-margin-top: 148px;
+      }
+      .area:first-of-type { border-top: none; padding-top: 8px; }
+      /* ---------- Area em destaque ---------- */
+      .area.area-destaque { background: var(--blue); color: var(--ivory); padding: 40px 32px; border-radius: 12px; border-top: none; }
+      .area-destaque .num { color: #D9B98F; }
+      .area-destaque .area-sub { color: #EDE3CE; }
+      .area-destaque .area-cols ul, .area-destaque .area-cols p { color: #EDE3CE; }
+      @media (max-width: 860px) { .area-destaque { padding: 32px 24px; } }
+
+      .area .num {
+        font-family: "Source Serif 4", Georgia, serif; font-size: 44px; font-weight: 600;
+        color: var(--taupe); line-height: 1;
+      }
+      .area h3 { font-size: 27px; font-weight: 600; margin-top: 12px; }
+      .area .area-sub { margin-top: 12px; color: var(--ink-soft); }
+      .area-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+      .area-cols h4 {
+        margin: 0 0 12px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase;
+        color: var(--taupe-dark); font-family: "Source Sans 3", sans-serif; font-weight: 700;
+      }
+      @media (prefers-color-scheme: dark) { .area-cols h4 { color: #D9B98F; } }
+      .area-cols ul { margin: 0; padding-left: 20px; color: var(--ink-soft); }
+      .area-cols li { margin-bottom: 8px; }
+      .area-cols p { color: var(--ink-soft); }
+      @media (max-width: 860px) {
+        .area { grid-template-columns: 1fr; gap: 20px; }
+        .area-cols { grid-template-columns: 1fr; }
+      }
+
+      /* ---------- Como funciona ---------- */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .step {
+        background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px;
+      }
+      .step .n {
+        font-family: "Source Serif 4", Georgia, serif; font-size: 30px; font-weight: 600; color: var(--taupe);
+      }
+      .step h3 { font-size: 20px; margin: 12px 0 8px; }
+      .step p { color: var(--ink-soft); font-size: 16px; }
+      @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+
+      /* ---------- Sobre ---------- */
+      .sobre-in { display: grid; grid-template-columns: 380px 1fr; gap: 48px; align-items: start; }
+      .sobre-photo img { display:block; margin-inline:auto; border-radius: 12px; width: min(100%, 295px); height:auto; box-shadow: var(--shadow); }
+      .sobre-photo .cred {
+        margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px;
+        background: var(--card); font-size: 15.5px;
+      }
+      .sobre-photo .cred div { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; }
+      .sobre-photo .cred dt { color: var(--ink-soft); }
+      .sobre-photo .cred dd { margin: 0; font-weight: 700; text-align: right; }
+      .sobre-txt h2 { font-size: clamp(27px, 3.4vw, 38px); font-weight: 600; }
+      .sobre-txt p { margin-top: 16px; color: var(--ink-soft); font-size: 18px; }
+      .sobre-txt p strong { color: var(--ink); }
+      @media (max-width: 860px) { .sobre-in { grid-template-columns: 1fr; } .sobre-photo { max-width: 420px; } }
+
+      /* ---------- Artigos e Notícias ---------- */
+      .guia {
+        background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 32px;
+      }
+      .guia h3 { font-size: 24px; }
+      .guia .guia-meta { margin-top: 8px; font-size: 14.5px; color: var(--ink-soft); }
+      .guia details { margin-top: 16px; }
+      .guia summary {
+        cursor: pointer; font-weight: 700; color: var(--blue); min-height: 44px;
+        display: inline-flex; align-items: center; padding: 8px 0;
+      }
+      @media (prefers-color-scheme: dark) { .guia summary { color: #D9B98F; } }
+      .guia .guia-body { margin-top: 8px; color: var(--ink-soft); }
+      .guia .guia-body p { margin-top: 12px; }
+      .guia .guia-body strong { color: var(--ink); }
+      .guia .guia-body ul { margin: 12px 0 0; padding-left: 20px; }
+      .guia .guia-body li { margin-bottom: 8px; }
+
+      /* ---------- FAQ ---------- */
+      .faq-list { max-width: 820px; }
+      .faq-list details { border-top: 1px solid var(--line); padding: 8px 0; }
+      .faq-list details:last-child { border-bottom: 1px solid var(--line); }
+      .faq-list summary {
+        cursor: pointer; font-family: "Source Serif 4", Georgia, serif; font-size: 20px; font-weight: 600;
+        min-height: 48px; display: flex; align-items: center; padding: 12px 0; list-style: none;
+      }
+      .faq-list summary::-webkit-details-marker { display: none; }
+      .faq-list summary::after { content: "+"; margin-left: auto; color: var(--taupe); font-size: 26px; font-family: "Source Sans 3", sans-serif; }
+      .faq-list details[open ] summary::after { content: "–"; }
+      .faq-list details p { color: var(--ink-soft); padding: 0 0 20px; max-width: 46em; }
+
+      /* ---------- Contato ---------- */
+      .contato { background: var(--blue); color: var(--ivory); }
+      .contato-in { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; padding-top: 72px; padding-bottom: 72px; }
+      .contato h2 { font-size: clamp(27px, 3.4vw, 38px); font-weight: 600; }
+      .contato .rule { width: 48px; height: 3px; background: var(--taupe); border: none; margin: 0 0 20px; }
+      .contato p { margin-top: 16px; color: #EDE3CE; font-size: 18px; max-width: 32em; }
+      .contato .btn { margin-top: 28px; }
+      .canais { display: flex; flex-direction: column; gap: 16px; }
+      .canal {
+        border: 1px solid rgba(255, 247, 233, 0.28); border-radius: 12px; padding: 20px 20px;
+        text-decoration: none; display: block; min-height: 44px;
+      }
+      .canal:hover { border-color: var(--taupe); background: rgba(166, 122, 85, 0.14); }
+      .canal .c-label { font-size: 13.5px; letter-spacing: 0.08em; text-transform: uppercase; color: #D9B98F; font-weight: 700; }
+      .canal .c-value { font-size: 19px; font-weight: 700; margin-top: 4px; }
+      .canal .c-note { font-size: 15px; color: #EDE3CE; margin-top: 4px; }
+      @media (max-width: 860px) { .contato-in { grid-template-columns: 1fr; padding-top: 52px; padding-bottom: 52px; } }
+
+      /* ---------- Rodapé ---------- */
+      footer.site { background: var(--blue-deep); color: #CBBFA4; padding: 44px 0 36px; font-size: 15px; }
+      .foot-in { display: flex; flex-wrap: wrap; gap: 28px; justify-content: space-between; align-items: flex-start; }
+      .foot-in img { height: 46px; width: auto; }
+      footer.site nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+      footer.site nav a { text-decoration: none; padding: 8px 0; min-height: 36px; display: inline-flex; align-items: center; }
+      footer.site nav a:hover { color: var(--ivory); }
+      .foot-legal { margin-top: 28px; border-top: 1px solid rgba(255, 247, 233, 0.16); padding-top: 20px; max-width: 62em; }
+      .foot-legal p { margin-top: 8px; }
+
+      .whats-float {
+        position: fixed; right: 18px; bottom: 18px; z-index: 60;
+        width: 58px; height: 58px; border-radius: 50%; background: #137638;
+        display: inline-flex; align-items: center; justify-content: center;
+        box-shadow: var(--shadow); text-decoration: none;
+      }
+      .whats-float:hover { background: #0E5B2B; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn { transition: none; }
+      }
+          .steps p { } @media (max-width: 860px) { .steps[style] { grid-template-columns: 1fr !important; } }
+    </style>
+  </head>
+  <body>
+<header class="site">
+      <div class="wrap header-in">
+        <a class="brand" href="/" aria-label="Paulo Freitas Advocacia — início">
+          <picture>
+            <source srcset="/marca-4ef3b240fc.png" media="(prefers-color-scheme: dark)" />
+            <img src="/marca-b39729801b.png" alt="Paulo Freitas Advocacia" />
+          </picture>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <nav class="main" id="mainNav" aria-label="Navegação principal">
+          <a href="/#tributario">Tributário</a>
+          <a href="/#trabalhista">Trabalhista</a>
+          <a href="/#contratos">Contratos</a>
+          <a href="/#digital">Direito Digital</a>
+          <a href="/#sobre">Sobre</a>
+          <a href="/#artigos-e-noticias">Artigos e Notícias</a>
+          <a href="/mentoria.html">Mentoria</a>
+          <a class="btn btn-whats btn-sm" href="https://wa.me/5566920014543?text=Ol%C3%A1%2C%20gostaria%20de%20apresentar%20um%20assunto%20da%20minha%20empresa." target="_blank" rel="noopener">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="wrap hero-in" style="grid-template-columns:1fr">
+          <div>
+            <hr class="rule" />
+            <h1>Mentoria <em>Muse na Advocacia</em></h1>
+            <p class="lead">O passo a passo completo para usar o Muse como ferramenta de trabalho no seu escritório: um assessor de inteligência artificial por área do Direito, com regras, método e conferência humana antes de qualquer providência.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-whats hero-whatsapp" href="https://wa.me/5566920014543?text=Ol%C3%A1%2C%20quero%20fazer%20minha%20pr%C3%A9-inscri%C3%A7%C3%A3o%20na%20mentoria%20Claude%20na%20Advocacia." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg> Fazer minha pré-inscrição</a>
+              <a class="btn btn-outline" href="#conteudo">Ver o conteúdo</a>
+            </div>
+            <p style="margin-top:20px;font-size:15.5px;color:#EDE3CE">As inscrições ainda não estão abertas. Quem faz a pré-inscrição recebe primeiro o conteúdo completo, o formato, as datas e o valor.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap">
+          <div class="sec-head">
+            <hr class="rule" />
+            <h2>O que é a mentoria</h2>
+            <p>Uma mentoria prática, ao vivo, com Paulo Alessandro de Freitas, advogado (OAB/MT 28.249) e programador. Ela ensina o método que ele usa no próprio escritório: a inteligência artificial prepara, organiza e minuta; o advogado confere, decide e assina.</p>
+          </div>
+          <p style="color:var(--ink-soft);font-size:18px;max-width:46em">Nada de teoria solta nem de promessa milagrosa. O ponto de partida é a rotina real de um escritório de advocacia, demonstrada com exemplos fictícios, sem expor caso de cliente. Você sai com os seus assessores criados e com as regras do seu escritório registradas.</p>
+        </div>
+      </section>
+
+      <section class="block alt" id="conteudo" style="scroll-margin-top:148px">
+        <div class="wrap">
+          <div class="sec-head">
+            <hr class="rule" />
+            <h2>O que você vai aprender</h2>
+            <p>Do primeiro acesso à implantação no seu escritório, na ordem em que o trabalho acontece.</p>
+          </div>
+          <div class="steps" style="grid-template-columns:repeat(2,1fr)">
+            <div class="step"><div class="n">1</div><h3>Como o Muse funciona</h3><p>Conversa, contexto e regras: o que a ferramenta faz, onde ela erra e quais são os limites. Inclui o cuidado com o sigilo: as configurações de dados que todo advogado precisa conferir antes de usar informações reais.</p></div>
+            <div class="step"><div class="n">2</div><h3>Conectores na rotina</h3><p>Gmail e Google Drive ligados ao Muse: triagem dos e-mails que chegam e organização dos arquivos de cada caso, com um dossiê por processo e nada solto.</p></div>
+            <div class="step"><div class="n">3</div><h3>Assessores por área</h3><p>A criação, passo a passo, de um assessor jurídico: papel definido, regras fixas, formato das respostas e a trava de que nada sai sem a aprovação do advogado.</p></div>
+            <div class="step"><div class="n">4</div><h3>Método e conferência humana</h3><p>Como pedir, como conferir e como corrigir: análise em blocos, prazos sempre conferidos na fonte oficial e minuta sinalizada como minuta, nunca como peça pronta.</p></div>
+            <div class="step"><div class="n">5</div><h3>Marketing jurídico com IA</h3><p>Um assessor de marketing que trabalha dentro do Provimento 205/2021 da OAB: conteúdo informativo, sem promessa de resultado e sem captação de clientes.</p></div>
+            <div class="step"><div class="n">6</div><h3>Implantação acompanhada</h3><p>A aplicação do método no seu escritório, área por área, com acompanhamento da implantação e ajustes das regras à sua rotina.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap">
+          <div class="sec-head">
+            <hr class="rule" />
+            <h2>Como funciona a pré-inscrição</h2>
+            <p>Simples, em três passos.</p>
+          </div>
+          <div class="steps">
+            <div class="step"><div class="n">1</div><h3>Você registra o interesse</h3><p>Clica no botão desta página e chama o escritório no WhatsApp com a mensagem de pré-inscrição já preenchida. Leva menos de um minuto.</p></div>
+            <div class="step"><div class="n">2</div><h3>Você recebe tudo primeiro</h3><p>Quando as inscrições abrirem, quem está na pré-inscrição recebe antes o conteúdo completo, o formato, as datas e o valor da mentoria.</p></div>
+            <div class="step"><div class="n">3</div><h3>A inscrição acontece na abertura</h3><p>Com todas as condições publicadas na página, você decide com calma se entra na primeira turma. A pré-inscrição não é uma compra e não gera nenhuma cobrança.</p></div>
+          </div>
+          <p style="margin-top:32px;color:var(--ink-soft);font-size:17px;max-width:46em"><strong style="color:var(--ink)">Para quem é:</strong> advogados e escritórios que querem usar inteligência artificial com método, segurança e sigilo, sem depender de tentativa e erro. Não é preciso saber programar.</p>
+        </div>
+      </section>
+
+      <section class="contato" id="pre-inscricao" style="scroll-margin-top:148px">
+        <div class="wrap contato-in">
+          <div>
+            <hr class="rule" />
+            <h2>Faça sua pré-inscrição</h2>
+            <p>Chame no WhatsApp e registre seu interesse na primeira turma da mentoria Muse na Advocacia. Você recebe os detalhes antes da abertura oficial das inscrições.</p>
+            <a class="btn btn-whats" href="https://wa.me/5566920014543?text=Ol%C3%A1%2C%20quero%20fazer%20minha%20pr%C3%A9-inscri%C3%A7%C3%A3o%20na%20mentoria%20Claude%20na%20Advocacia." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg> Quero a pré-inscrição</a>
+          </div>
+          <div class="canais">
+            <a class="canal" href="https://wa.me/5566920014543?text=Ol%C3%A1%2C%20quero%20fazer%20minha%20pr%C3%A9-inscri%C3%A7%C3%A3o%20na%20mentoria%20Claude%20na%20Advocacia." target="_blank" rel="noopener">
+              <div class="c-label">WhatsApp</div>
+              <div class="c-value">+55 66 92001-4543</div>
+              <div class="c-note">Canal do escritório, com a mensagem de pré-inscrição pronta</div>
+            </a>
+            <a class="canal" href="https://www.instagram.com/pauloalessandrofreitas" target="_blank" rel="noopener">
+              <div class="c-label">Instagram</div>
+              <div class="c-value">@pauloalessandrofreitas</div>
+              <div class="c-note">Lives e conteúdo sobre IA na advocacia</div>
+            </a>
+            <div class="canal">
+              <div class="c-label">Quem ensina</div>
+              <div class="c-value">Paulo Alessandro de Freitas</div>
+              <div class="c-note">Advogado, OAB/MT 28.249, e programador, em Rondonópolis/MT</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+<footer class="site">
+      <div class="wrap">
+        <div class="foot-in">
+          <img src="/marca-4ef3b240fc.png" alt="Paulo Freitas Advocacia" />
+          <nav aria-label="Rodapé">
+            <a href="/#tributario">Tributário</a>
+            <a href="/#trabalhista">Trabalhista</a>
+            <a href="/#contratos">Contratos</a>
+            <a href="/#digital">Direito Digital</a>
+            <a href="/#sobre">Sobre</a>
+            <a href="/#artigos-e-noticias">Artigos e Notícias</a>
+            <a href="/mentoria.html">Mentoria</a>
+            <a href="/#contato">Contato</a>
+          </nav>
+        </div>
+        <div class="foot-legal">
+          <p><strong>Paulo Freitas Advocacia</strong> — Paulo Alessandro de Freitas · OAB/MT 28.249 · Rondonópolis/MT · WhatsApp +55 66 92001-4543</p>
+          <p>As informações deste site têm caráter meramente informativo, nos termos do Provimento nº 205/2021 da OAB, e não constituem consulta jurídica nem promessa de resultado. Cada caso deve ser analisado individualmente.</p>
+          <p>A mentoria Muse na Advocacia é um produto educacional. Não é consultoria jurídica e não substitui a análise de casos concretos.</p>
+          <p>© <span id="ano">2026</span> Paulo Freitas Advocacia. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <a class="whats-float" href="https://wa.me/5566920014543?text=Ol%C3%A1%2C%20quero%20fazer%20minha%20pr%C3%A9-inscri%C3%A7%C3%A3o%20na%20mentoria%20Claude%20na%20Advocacia." target="_blank" rel="noopener" aria-label="Fazer pré-inscrição na mentoria pelo WhatsApp">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+    </a>
+
+
+    <script>
+      (function () {
+        var toggle = document.getElementById('menuToggle');
+        var nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+        });
+        nav.addEventListener('click', function (e) {
+          if (e.target.closest('a')) {
+            nav.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.getElementById('ano').textContent = new Date().getFullYear();
+      })();
+    </script>
+
+  </body>
+</html>
