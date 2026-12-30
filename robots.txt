@@ -11,3 +11,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://paulofreitas.adv.br/sitemap.xml
+
+# Paulo Freitas Advocacia
